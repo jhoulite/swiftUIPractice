@@ -13,11 +13,14 @@ struct ContentView: View {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("今天的支出總共是 1,499 元")
+                .font(.largeTitle)
+                .fontWeight(.bold)
+                .foregroundStyle(.secondary)
         }
         .padding(.horizontal).padding(.bottom, 20)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
-        .background(.yellow)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        .background(Color(.secondarySystemBackground))
     }
 }
 
