@@ -11,9 +11,9 @@ struct ExpenseRow: View {
     var body: some View {
         HStack(alignment: .center, spacing: 16) {
             Image(systemName: "fork.knife")
-                .foregroundStyle(.white)
+                .foregroundStyle(.black.opacity(0.6))
                 .frame(width: 36, height: 36)
-                .background(.blue)
+                .background(.defaultFoodPrimary)
                 .clipShape(.circle)
             
             VStack(alignment: .leading) {
@@ -25,14 +25,15 @@ struct ExpenseRow: View {
             VStack(alignment: .trailing, spacing: 2) {
                 Text("NT 50") //currency + .amount
                     .font(.subheadline)
-                    .foregroundStyle(Color.pink)
+                    .foregroundStyle(.amountExpense)
+                    .fontWeight(.bold)
                 Text("14:32") //time of the date
                     .font(.caption2)
                     .foregroundStyle(.placeholder)
             }
         }
         .padding(EdgeInsets(top: 8, leading: 16, bottom: 8, trailing: 16))
-        .background(.gray.opacity(0.1))
+        .background(.defaultFoodPrimary.opacity(0.1))
     }
 }
 
