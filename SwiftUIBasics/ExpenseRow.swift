@@ -10,12 +10,11 @@ import SwiftUI
 struct ExpenseRow: View {
     var body: some View {
         HStack(alignment: .center, spacing: 16) {
-            VStack {
-                Image(systemName: "fork.knife")
-            }
-            .padding(8)
-            .background(.blue)
-            .clipShape(.circle)
+            Image(systemName: "fork.knife")
+                .foregroundStyle(.white)
+                .frame(width: 36, height: 36)
+                .background(.blue)
+                .clipShape(.circle)
             
             VStack(alignment: .leading) {
                 Text("餐飲") // .type.rawvalue
