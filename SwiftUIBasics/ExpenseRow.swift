@@ -11,7 +11,7 @@ struct ExpenseRow: View {
     let expense: Expense
     var body: some View {
         HStack(alignment: .center, spacing: .space16) {
-            Image(systemName: "fork.knife")
+            Image(systemName: expense.type.symbolName)
                 .foregroundStyle(.black.opacity(0.6))
                 .frame(width: 36, height: 36)
                 .background(.defaultFoodPrimary)
@@ -43,6 +43,8 @@ struct ExpenseRow: View {
 #Preview {
     VStack(spacing: .space2) {
         ExpenseRow(expense: .init(type: .food, amount: 50, noteText: "乾麵"))
-        ExpenseRow(expense: .init(type: .food, amount: 75))
+        ExpenseRow(expense: .init(type: .transportation, amount: 75))
+        ExpenseRow(expense: .init(type: .dailyGoods, amount: 300))
+        ExpenseRow(expense: .init(type: .entertainment, amount: 150))
     }
 }

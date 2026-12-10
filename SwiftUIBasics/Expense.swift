@@ -11,6 +11,17 @@ enum ExpenseType: String {
     case transportation = "交通"
     case entertainment = "娛樂"
     case dailyGoods = "日用品"
+    
+    var symbolName: String {
+        switch self {
+            
+        case .food: return "fork.knife"
+        case .transportation: return "cablecar.fill"
+        case .entertainment: return "popcorn.fill"
+        case .dailyGoods: return "cart.fill"
+            
+        }
+    }
 }
 
 struct Expense {
