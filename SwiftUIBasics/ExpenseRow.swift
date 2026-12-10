@@ -17,18 +17,18 @@ struct ExpenseRow: View {
                 .clipShape(.circle)
             
             VStack(alignment: .leading) {
-                Text("餐飲") // .type.rawvalue
-                Text("乾麵")
-                    .font(.caption)// .displayText
+                Text("餐飲")// .type.rawvalue
+                    .font(.typeText)
+                Text("乾麵")// .displayText
+                    .font(.noteText)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             VStack(alignment: .trailing, spacing: .space2) {
                 Text("NT 50") //currency + .amount
-                    .font(.subheadline)
+                    .font(.amountText)
                     .foregroundStyle(.amountExpense)
-                    .fontWeight(.bold)
                 Text("14:32") //time of the date
-                    .font(.caption2)
+                    .font(.timeText)
                     .foregroundStyle(.placeholder)
             }
         }
