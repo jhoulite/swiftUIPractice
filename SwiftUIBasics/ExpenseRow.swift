@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct ExpenseRow: View {
+    let displayText: String
     var body: some View {
         HStack(alignment: .center, spacing: .space16) {
             Image(systemName: "fork.knife")
@@ -19,7 +20,7 @@ struct ExpenseRow: View {
             VStack(alignment: .leading) {
                 Text("餐飲")// .type.rawvalue
                     .font(.typeText)
-                Text("乾麵")// .displayText
+                Text(displayText)
                     .font(.noteText)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -38,5 +39,8 @@ struct ExpenseRow: View {
 }
 
 #Preview {
-    ExpenseRow()
+    VStack(spacing: .space2) {
+        ExpenseRow(displayText: "乾麵")
+        ExpenseRow(displayText: "牛肉麵")
+    }
 }
