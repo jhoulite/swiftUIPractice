@@ -14,7 +14,7 @@ struct ExpenseRow: View {
             Image(systemName: expense.type.symbolName)
                 .foregroundStyle(.black.opacity(0.6))
                 .frame(width: 36, height: 36)
-                .background(.defaultFoodPrimary)
+                .background(expense.type.typeCircleColor)
                 .clipShape(.circle)
             
             VStack(alignment: .leading) {

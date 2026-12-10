@@ -5,6 +5,7 @@
 //  Created by Taku on 2026/12/10.
 //
 import Foundation
+import SwiftUI
 
 enum ExpenseType: String {
     case food = "餐飲"
@@ -14,12 +15,19 @@ enum ExpenseType: String {
     
     var symbolName: String {
         switch self {
-            
-        case .food: return "fork.knife"
-        case .transportation: return "cablecar.fill"
-        case .entertainment: return "popcorn.fill"
-        case .dailyGoods: return "cart.fill"
-            
+        case .food: "fork.knife"
+        case .transportation: "cablecar.fill"
+        case .entertainment: "popcorn.fill"
+        case .dailyGoods: "cart.fill"
+        }
+    }
+    
+    var typeCircleColor: Color {
+        switch self {
+        case .food: .defaultFoodPrimary
+        case .transportation: .defaultTransportationPrimary
+        case .entertainment: .defaultEntertainmentPrimary
+        case .dailyGoods: .defaultDailyGoodsPrimary
         }
     }
 }
