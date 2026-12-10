@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack(alignment: .leading, spacing: 20) {
+        VStack(alignment: .leading, spacing: .space20) {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
@@ -18,7 +18,7 @@ struct ContentView: View {
                 .fontWeight(.bold)
                 .foregroundStyle(.secondary)
         }
-        .padding(.horizontal).padding(.bottom, 20)
+        .padding(.horizontal).padding(.bottom, .space20)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         .background(Color(.secondarySystemBackground))
     }
