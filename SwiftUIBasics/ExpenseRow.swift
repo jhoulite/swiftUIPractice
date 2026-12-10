@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ExpenseRow: View {
-    let displayText: String
+    let expense: Expense
     var body: some View {
         HStack(alignment: .center, spacing: .space16) {
             Image(systemName: "fork.knife")
@@ -18,14 +18,16 @@ struct ExpenseRow: View {
                 .clipShape(.circle)
             
             VStack(alignment: .leading) {
-                Text("餐飲")// .type.rawvalue
+                Text(expense.type.rawValue)
                     .font(.typeText)
-                Text(displayText)
-                    .font(.noteText)
+                if let expenseNoteText = expense.noteText {
+                    Text(expenseNoteText)
+                        .font(.noteText)
+                }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             VStack(alignment: .trailing, spacing: .space2) {
-                Text("NT 50") //currency + .amount
+                Text("NT \(expense.amount)")
                     .font(.amountText)
                     .foregroundStyle(.amountExpense)
                 Text("14:32") //time of the date
@@ -40,7 +42,7 @@ struct ExpenseRow: View {
 
 #Preview {
     VStack(spacing: .space2) {
-        ExpenseRow(displayText: "乾麵")
-        ExpenseRow(displayText: "牛肉麵")
+        ExpenseRow(expense: .init(type: .food, amount: 50, noteText: "乾麵"))
+        ExpenseRow(expense: .init(type: .food, amount: 75))
     }
 }
