@@ -32,7 +32,8 @@ enum ExpenseType: String {
     }
 }
 
-struct Expense {
+struct Expense: Identifiable {
+    let id: UUID = UUID()
     var date: Date
     var type: ExpenseType
     var amount: Int
