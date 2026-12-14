@@ -33,6 +33,7 @@ enum ExpenseType: String {
 }
 
 struct Expense {
+    var date: Date
     var type: ExpenseType
     var amount: Int
     var noteText: String?

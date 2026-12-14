@@ -30,7 +30,7 @@ struct ExpenseRow: View {
                 Text("NT \(expense.amount)")
                     .font(.amountText)
                     .foregroundStyle(.amountExpense)
-                Text("14:32") //time of the date
+                Text(expense.date, format: .dateTime.hour().minute())
                     .font(.timeText)
                     .foregroundStyle(.placeholder)
             }
@@ -42,9 +42,9 @@ struct ExpenseRow: View {
 
 #Preview {
     VStack(spacing: .space2) {
-        ExpenseRow(expense: .init(type: .food, amount: 50, noteText: "乾麵"))
-        ExpenseRow(expense: .init(type: .transportation, amount: 75))
-        ExpenseRow(expense: .init(type: .dailyGoods, amount: 300))
-        ExpenseRow(expense: .init(type: .entertainment, amount: 150))
+        ExpenseRow(expense: .init(date: .now.addingTimeInterval(-60*60*5), type: .food, amount: 50, noteText: "乾麵"))
+        ExpenseRow(expense: .init(date: .now.addingTimeInterval(-60*60*4), type: .transportation, amount: 75))
+        ExpenseRow(expense: .init(date: .now.addingTimeInterval(-60*60*3), type: .dailyGoods, amount: 300))
+        ExpenseRow(expense: .init(date: .now.addingTimeInterval(-60*60*1), type: .entertainment, amount: 150))
     }
 }
