@@ -8,6 +8,9 @@ import Foundation
 
 extension Expense {
     private static let exampleDataArray: [Expense] = [
+        .init(date: .now.addingTimeInterval(-60*60*24*3), type: .food, amount: 500),
+        .init(date: .now.addingTimeInterval(-60*60*24), type: .food, amount: 70),
+        .init(date: .now.addingTimeInterval(-60*60*18), type: .transportation, amount: 150),
         .init(date: .now.addingTimeInterval(-60*60*15), type: .entertainment, amount: 350),
         .init(date: .now.addingTimeInterval(-60*60*10), type: .dailyGoods, amount: 800, noteText: "菜菜跟洗劑"),
         .init(date: .now.addingTimeInterval(-(60*60 + 60*45)), type: .transportation, amount: 50),

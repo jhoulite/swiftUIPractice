@@ -35,6 +35,7 @@ enum ExpenseType: String {
 struct Expense: Identifiable {
     let id: UUID = UUID()
     var date: Date
+    var day: Date { Calendar.current.startOfDay(for: self.date) }
     var type: ExpenseType
     var amount: Int
     var noteText: String?
