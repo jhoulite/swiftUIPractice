@@ -41,9 +41,5 @@ struct ExpenseRow: View {
 }
 
 #Preview {
-    VStack(spacing: .space2) {
-        ForEach(Expense.exampleData) { expense in
-            ExpenseRow(expense: expense)
-        }
-    }
+    ExpenseRow(expense: Expense.exampleData[0])
 }
