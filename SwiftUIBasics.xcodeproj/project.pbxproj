@@ -86,11 +86,12 @@
 				};
 			};
 			buildConfigurationList = 31F14B0730C65DB700CFF774 /* Build configuration list for PBXProject "SwiftUIBasics" */;
-			developmentRegion = en;
+			developmentRegion = "zh-Hant";
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
+				"zh-Hant",
 			);
 			mainGroup = 31F14B0330C65DB700CFF774;
 			minimizedProjectReferenceProxies = 1;
