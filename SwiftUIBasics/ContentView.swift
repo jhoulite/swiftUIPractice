@@ -10,11 +10,9 @@ import SwiftUI
 struct ContentView: View {
     let expenses: [Expense]
     var totalAmount: Int {
-        var total = 0
-        for expense in expenses {
-            total += expense.amount
-        }
-        return total
+        let expensesWithOnlyAmounts: [Int] = expenses.map { $0.amount }
+        return expensesWithOnlyAmounts.reduce(0){ currentTotal, newValue in currentTotal + newValue }
+        // 也常見為 reduce(0, +)
     }
     
     var body: some View {
