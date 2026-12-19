@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    let expenses: [Expense]
+    @State private var expenses: [Expense] = Expense.exampleData
     var totalAmount: Int {
         let expensesWithOnlyAmounts: [Int] = expenses.map { $0.amount }
         return expensesWithOnlyAmounts.reduce(0){ currentTotal, newValue in currentTotal + newValue }
@@ -22,6 +22,9 @@ struct ContentView: View {
                     .font(.title)
                     .fontWeight(.bold)
                     .foregroundStyle(.secondary)
+                Button("加一筆") {
+                    expenses.append(.init(date: .now, type: .food, amount: 50))
+                }
             }
             .padding(.horizontal).padding(.bottom, .space20).padding(.top, .space20).padding(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -33,5 +36,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView(expenses: Expense.exampleData)
+    ContentView()
 }

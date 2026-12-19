@@ -9,7 +9,8 @@ import SwiftUI
 
 struct ExpenseList: View {
     let expenses: [Expense]
-    var expensesByDay: [Date: [Expense]] { Dictionary(grouping: expenses, by: { $0.day }) }
+    var expensesSortedByDate: [Expense] { expenses.sorted(by: { $0.date > $1.date }) }
+    var expensesByDay: [Date: [Expense]] { Dictionary(grouping: expensesSortedByDate, by: { $0.day }) }
     var days: [Date] { expensesByDay.keys.sorted(by: { $0 > $1 }) }
     
     func sectionTitle(for day: Date) -> String {
