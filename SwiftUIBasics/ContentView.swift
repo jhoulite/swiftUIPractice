@@ -22,9 +22,7 @@ struct ContentView: View {
                     .font(.title)
                     .fontWeight(.bold)
                     .foregroundStyle(.secondary)
-                Button("加一筆") {
-                    expenses.append(.init(date: .now, type: .food, amount: 50))
-                }
+                AddExpenseButton(expenses: $expenses)
             }
             .padding(.horizontal).padding(.bottom, .space20).padding(.top, .space20).padding(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
