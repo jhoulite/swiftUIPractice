@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import DesignKit
 
 struct ContentView: View {
     @State private var expenses: [Expense] = Expense.exampleData

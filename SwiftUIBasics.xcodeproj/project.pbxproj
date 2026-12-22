@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		319478BE30DA53CD0000477B /* DesignKit in Frameworks */ = {isa = PBXBuildFile; productRef = 319478BD30DA53CD0000477B /* DesignKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		31F14B0C30C65DB700CFF774 /* SwiftUIBasics.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftUIBasics.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				319478BE30DA53CD0000477B /* DesignKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = SwiftUIBasics;
 			packageProductDependencies = (
+				319478BD30DA53CD0000477B /* DesignKit */,
 			);
 			productName = SwiftUIBasics;
 			productReference = 31F14B0C30C65DB700CFF774 /* SwiftUIBasics.app */;
@@ -95,6 +101,9 @@
 			);
 			mainGroup = 31F14B0330C65DB700CFF774;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				319478BC30DA53CD0000477B /* XCLocalSwiftPackageReference "../DesignKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 31F14B0D30C65DB700CFF774 /* Products */;
 			projectDirPath = "";
@@ -333,6 +342,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		319478BC30DA53CD0000477B /* XCLocalSwiftPackageReference "../DesignKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../DesignKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		319478BD30DA53CD0000477B /* DesignKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 31F14B0430C65DB700CFF774 /* Project object */;
 }

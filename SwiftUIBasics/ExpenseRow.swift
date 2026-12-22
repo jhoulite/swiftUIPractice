@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import DesignKit
 
 struct ExpenseRow: View {
     let expense: Expense
