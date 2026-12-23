@@ -27,7 +27,7 @@ struct ContentView: View {
             }
             .padding(.horizontal).padding(.bottom, .space20).padding(.top, .space20).padding(.leading)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(.systemGroupedBackground))
+            .background(.appBackground)
             
             ExpenseList(expenses: expenses)
         }

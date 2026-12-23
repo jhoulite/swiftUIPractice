@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import DesignKit
 
 struct ExpenseList: View {
     let expenses: [Expense]
@@ -31,11 +32,14 @@ struct ExpenseList: View {
                             ExpenseRow(expense: singleExpense)
                             .listRowInsets(EdgeInsets())
                             .listRowSeparator(.hidden)
+                            .listRowBackground(Color.rowBackground)
                     }
                 }
             }
         }
         .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
+        .background(.appBackground)
     }
 }
 

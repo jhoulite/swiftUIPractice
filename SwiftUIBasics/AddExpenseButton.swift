@@ -16,9 +16,9 @@ struct AddExpenseButton: View {
         } label: {
            Text("+ New Expense")
                 .fontWeight(.bold)
-                .foregroundStyle(Color(red: 0x3F / 255, green: 0x5A / 255, blue: 0x62 / 255))
+                .foregroundStyle(.appBackground)
                 .padding(EdgeInsets(top: .space8, leading: .space20, bottom: .space8, trailing: .space20))
-                .background(Color(red: 224 / 255, green: 168 / 255, blue: 100 / 255))
+                .background(.defaultFoodPrimary)
                 .clipShape(.rect(cornerRadius: 8))
         }
     }
