@@ -16,10 +16,10 @@ enum ExpenseType: String {
     
     var symbolName: String {
         switch self {
-        case .food: "fork.knife"
-        case .transportation: "cablecar.fill"
-        case .entertainment: "popcorn.fill"
-        case .dailyGoods: "cart.fill"
+        case .food: "categoryFood"
+        case .transportation: "categoryTransportation"
+        case .entertainment: "categoryEntertainment"
+        case .dailyGoods: "categoryDailyfood"
         }
     }
     
@@ -29,6 +29,15 @@ enum ExpenseType: String {
         case .transportation: .defaultTransportationPrimary
         case .entertainment: .defaultEntertainmentPrimary
         case .dailyGoods: .defaultDailyGoodsPrimary
+        }
+    }
+    
+    var iconColor: Color {
+        switch self {
+        case .food: .defaultFoodIconPrimary
+        case .transportation: .defaultTransportationIconPrimary
+        case .entertainment: .defaultEntertainmentIconPrimary
+        case .dailyGoods: .defaultDailyGoodsIconPrimary
         }
     }
 }

@@ -12,11 +12,7 @@ struct ExpenseRow: View {
     let expense: Expense
     var body: some View {
         HStack(alignment: .center, spacing: .space16) {
-            Image(systemName: expense.type.symbolName)
-                .foregroundStyle(.black.opacity(0.6))
-                .frame(width: 36, height: 36)
-                .background(expense.type.typeCircleColor)
-                .clipShape(.circle)
+            CategoryIcon(iconName: expense.type.symbolName, capColor: expense.type.typeCircleColor, iconColor: expense.type.iconColor)
             
             VStack(alignment: .leading) {
                 Text(expense.type.rawValue)
@@ -37,7 +33,6 @@ struct ExpenseRow: View {
             }
         }
         .padding(EdgeInsets(top: .space8, leading: .space16, bottom: .space8, trailing: .space16))
-        .background(.defaultFoodPrimary.opacity(0.1))
     }
 }
 
